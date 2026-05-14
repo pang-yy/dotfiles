@@ -1,8 +1,0 @@
-# Installation files
-*/temp/
-
-# Vim
-*.netrwhist
-
-# Nvim
-*/.luarc.json
